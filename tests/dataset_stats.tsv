@@ -1,0 +1,68 @@
+Corpus	Language	639-3 Code	Language Family	Sub-family	Entity Types	Tokens	Mentions	Sentences
+AnCora	Catalan	cat	Indo-European	Romance	4	435,107	24,276	13,584
+AnCora	Spanish	spa	Indo-European	Romance	6	547,219	36,941	17,349
+AQMAR	Arabic	ara	Afro-Asiatic	Semitic	4	73,853	5,874	2,643
+ArmanPersoNER	Persian	fas	Indo-European	Indo-Iranian	6	249,996	13,070	7,681
+BarNER	Bavarian German	bar	Indo-European	Germanic	23	75,690	4,192	3,577
+CONLL02	Dutch	nld	Indo-European	Germanic	4	309,206	19,901	23,896
+CONLL02	Spanish	spa	Indo-European	Romance	4	369,171	26,709	11,755
+DaNE	Danish	dan	Indo-European	Germanic	4	100,733	5,041	5,512
+EIEC	Basque	eus	Isolate		4	59,759	4,748	3,394
+elNER	Greek	ell	Indo-European	Hellenic	18	623,700	63,714	21,152
+EverestNER	Nepali	nep	Indo-European	Indo-Iranian	5	308,353	24,588	15,798
+GermEval	German	deu	Indo-European	Germanic	12	591,005	37,930	31,300
+HiNER	Hindi	hin	Indo-European	Indo-Iranian	11	2,208,327	320,106	108,335
+hr500k	Croatian	hrv	Indo-European	Slavic	5	498,300	23,469	24,709
+Japanese_GSD	Japanese	jap	Japonic	Japonic	22	193,654	12,327	8,100
+KazNERD	Kazakh	kaz	Turkic	Kipchak	25	1,302,352	136,360	112,702
+KIND	Italian	ita	Indo-European	Romance	3	1,043,981	34,446	45,150
+L3Cube_MahaNER	Marathi	mar	Indo-European	Indo-Iranian	7	231,926	24,609	24,990
+MasakhaNER	Amharic	amh	Afro-Asiatic	Ethio-Semitic	4	37,032	3,133	2,500
+MasakhaNER	Hausa	hau	Afro-Asiatic	Chadic	4	80,152	5,957	2,720
+MasakhaNER	Igbo	ibo	Niger-Congo	Volta-Niger	4	61,668	5,262	3,190
+MasakhaNER	Kinyarwanda	kin	Niger-Congo	Bantu	4	68,819	5,292	3,015
+MasakhaNER	Luganda	lug	Niger-Congo	Bantu	4	46,615	4,223	2,003
+MasakhaNER	Luo	luo	Nilo-Saharan	Nilotic	4	26,303	1,852	921
+MasakhaNER	Naija	pcm	English Creole	West-African Pidgin	4	76,063	6,203	3,000
+MasakhaNER	Kiswahili	swa	Niger-Congo	Bantu	4	79,272	6,444	3,006
+MasakhaNER	Wolof	wol	Niger-Congo	Senegambia	4	52,872	2,018	2,674
+MasakhaNER	Yoruba	yor	Niger-Congo	Volta-Niger	4	83,285	4,354	3,035
+MasakhaNER_2.0	Bambara	bam	Niger-Congo	Mande	4	155,524	5,635	6,374
+MasakhaNER_2.0	Ghomálá'	bbj	Niger-Congo	Grassfields	4	69,459	4,098	4,833
+MasakhaNER_2.0	Éwé	ewe	Niger-Congo	Kwa	4	90,419	8,759	5,007
+MasakhaNER_2.0	Fon	fon	Niger-Congo	Volta-Niger	4	172,807	6,911	6,194
+MasakhaNER_2.0	Hausa	hau	Afro-Asiatic	Chadic	4	219,623	15,130	8,165
+MasakhaNER_2.0	Igbo	ibo	Niger-Congo	Volta-Niger	4	344,095	14,083	10,905
+MasakhaNER_2.0	Kinyarwanda	kin	Niger-Congo	Bantu	4	245,933	16,595	11,178
+MasakhaNER_2.0	Luganda	lug	Niger-Congo	Bantu	4	120,117	11,455	7,060
+MasakhaNER_2.0	Luo	luo	Nilo-Saharan	Nilotic	4	229,927	14,772	7,372
+MasakhaNER_2.0	Mossi	mos	Niger-Congo	Gur	4	168,141	6,143	6,474
+MasakhaNER_2.0	Chichewa	nya	Niger-Congo	Bantu	4	263,622	16,536	8,928
+MasakhaNER_2.0	Naija	pcm	English-Creole	West-African Pidgin	4	206,404	11,465	8,065
+MasakhaNER_2.0	chiShona	sna	Niger-Congo	Bantu	4	195,780	19,061	8,867
+MasakhaNER_2.0	Kiswahili	swa	Niger-Congo	Bantu	4	251,590	20,931	9,418
+MasakhaNER_2.0	Setswana	tsn	Niger-Congo	Bantu	4	141,067	7,248	4,984
+MasakhaNER_2.0	Akan/Twi	twi	Niger-Congo	Kwa	4	155,960	5,736	6,056
+MasakhaNER_2.0	Wolof	wol	Niger-Congo	Senegambia	4	181,028	7,431	6,561
+MasakhaNER_2.0	isiXhosa	xho	Niger-Congo	Bantu	4	127,217	11,627	8,168
+MasakhaNER_2.0	Yorùbá	yor	Niger-Congo	Volta-Niger	4	244,275	14,595	9,823
+MasakhaNER_2.0	Zulu	zul	Niger-Congo	Bantu	4	128,686	8,472	8,354
+NEMO_SPMRL	Hebrew	heb	Afro-Asiatic	Semitic	9	114,654	7,713	6,143
+NEMO_UD	Hebrew	heb	Afro-Asiatic	Semitic	9	114,654	7,714	6,143
+NorNE	Norwegian (Nynorsk)	nno	Indo-European	Germanic	9	301,353	13,932	17,575
+NorNE	Norwegian (Bokmål)	nob	Indo-European	Germanic	9	310,222	14,474	20,045
+RONEC	Romanian	ron	Indo-European	Romance	15	553,163	80,283	12,330
+SLI_Galician_Corpora	Galician	glg	Indo-European	Romance	4	202,334	8,483	8,138
+ssj500k	Slovenian	slv	Indo-European	Slavic	5	234,875	7,016	11,358
+ThaiNNER	Thai	tha	Kra-Dai	Tai	10	1,573,093	125,180	4,894
+TurkuNLP	Finnish	fin	Uralic	Finnic	6	202,114	11,448	15,136
+Tweebank	English	eng	Indo-European	Germanic	4	55,607	2,154	3,550
+UNER_Chinese_GSD	Mandarin Chinese	cmn	Sino-Tibetan	Sinitic	3	123,291	7,713	4,997
+UNER_Chinese_GSDSIMP	Mandarin Chinese	cmn	Sino-Tibetan	Sinitic	3	123,291	7,634	4,997
+UNER_English_EWT	English	eng	Indo-European	Germanic	3	254,825	9,076	16,621
+UNER_Maghrebi_Arabic_French-Arabizi	Romanized Maghrebi French-Arabic	arq	Afro-Asiatic	Semitic	3	19,793	1,718	1,287
+UNER_Portuguese-Bosque	Portuguese	por	Indo-European	Romance	3	227,827	10,717	9357
+UNER_Slovak_SNK	Slovak	slk	Indo-European	Slavic	3	106,097	4,258	10,604
+UNER_Swedish_Talkbanken	Swedish	swe	Indo-European	Germanic	3	96,820	1,186	6,026
+WNUT17	English	eng	Indo-European	Germanic	6	101,857	3,890	5,690
+WikiGoldSK	Slovak	slk	Indo-European	Slavic	4	128,944	10,801	6,696

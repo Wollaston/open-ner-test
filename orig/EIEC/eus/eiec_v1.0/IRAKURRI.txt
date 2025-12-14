@@ -1,0 +1,69 @@
+====================================================
+ Euskararako Izendun Entitateen Corpusa (EIEC) v1.0 
+====================================================
+
+Euskararako Izendun Entitateen Corpusa (EIEC) euskarazko esaldiez
+osatutako corpusa da, izendun entitateak eskuz etiketatuak
+dituena. Dokumentuak Euskaldunon Egunkariako albisteak dira.
+
+Etiketatutako entiateak ondorengo 4 kategoria hauetan sailkatu dira:
+pertsona (PER), lekua (LOC), erakunde (ORG) eta bestelakoa
+(OTH). Azken honetan, lehenengo 3 multzotan sailkatu ez diren
+entitateak egongo dira.
+
+
+
+Corpus fitxategien antolaketa
+---------------------------------
+Corpusa bi fitxategitan dago zatitua, bata entrenatze prozesuan
+erabiltzeko (named_ent_eu.train) eta, bestea, ebaluaziorako
+(named_ent_eu.test).
+
+Fitxategi hauetan lerro bakoitzeko hitz bat dago dagokion
+entitate-etiketarekin. Etiketa hauek IOB2 formatua jarraitzen dute
+(Tjong Kim Sang and Veenstra, 1999). Esaldi-jauziak lerro hutsen bidez
+daude kodetuta.
+
+
+
+Egileak
+-----------
+Iñaki Alegria, Irene Balza, Itsaso Esparza, Nerea Ezeiza, Izaskun Fernandez
+
+Egileen afiliazioa:
+ IXA Taldea, Euskal Herriko Unibertsitatea UPV/EHU
+
+
+
+Lizentzia
+-------------
+Copyright (C) by IXA Taldea, University of the Basque Country UPV/EHU. 
+Corpus hau Creative Commons Attribution 4.0 International License
+(CC BY 4.0) lizentziara atxikiturik dago. Lizentzia honen kopia hemen
+kontsulta daiteke: http://creativecommons.org/licenses/by/4.0/.
+
+
+
+Aitorpena
+-------------
+Corpus hau zure ikerketan erabiltzen baduzu, aipatu argitalpen hau
+mesedez:
+
+I. Alegria, O. Arregi, I. Balza, N. Ezeiza, I. Fernandez,
+R. Urizar. Design and Development of a Named Entity Recognizer for an
+Agglutinative Language. In: First International Joint Conference on
+NLP (IJC NLP04), Workshop on Named Entity Recognition. 2004
+
+
+
+Harremanetarako
+------------------
+Nerea Ezeiza n.ezeiza@ehu.eus
+
+
+
+Erreferentziak
+-----------------
+E.F. Tjong Kim Sang, J. Veenstra. Representing Text Chunks. In:
+Proceedings of EACL'99, pp. 173-179, Bergen, Norway. 1999
+

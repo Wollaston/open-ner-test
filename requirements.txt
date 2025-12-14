@@ -1,0 +1,8 @@
+git+https://github.com/bltlab/seqscore/@dev
+danlp
+regex
+pytest
+huggingface_hub
+datasets
+jinja2
+ruff

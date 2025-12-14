@@ -1,0 +1,5 @@
+{
+  "PER": ["PER", "PER-PART"],
+  "LOC": ["LOC", "GPE", "GPE_LOC", "LOC-PART", "GPE_ORG", "FACILITY"],
+  "ORG": ["ORG", "ORG-PART", "CORPORATION", "GROUP"]
+}
